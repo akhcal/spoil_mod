@@ -1,0 +1,2 @@
+# spoil_mod
+提供minecraft在禁止敌对生物生成时的一些配方
